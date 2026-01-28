@@ -1,5 +1,7 @@
-# 🧠 Agentic Supply Chain Assistant for Fan Merchandise  
-> A production-grade AI Agent prototype demonstrating **true agentic capabilities** — not just RAG, but a governable, traceable, and secure autonomous system.
+# 一个基础的供应链助手agent长啥样
+## agent需要在给定目标下，自己根据context（tool，rag，exec_result，memory，history）输出llm结果，直到达到目标。
+## agent在独立构建其个体的时候，需要注意可复现，鲁棒性地交付任务（还不设计到agent编排，多agent协同情况下）
+## 这涉及到了怎么在limited context里最大程度的约束LLM幻觉，从而输出为用户想要的结果
 
 ---
 
